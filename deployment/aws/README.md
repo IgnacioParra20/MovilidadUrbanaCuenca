@@ -37,7 +37,7 @@ M3 y M7 reciben variables explicitamente; el Compose compartido ya no carga sus
 archivos privados separados. Los Compose independientes de cada modulo conservan
 su configuracion propia por compatibilidad.
 
-Local: `docker compose --env-file .env up -d --build`.
+Local: `deployment/legacy/docker compose --env-file .env up -d --build`.
 AWS: `bash deployment/aws/deploy.sh check` y `bash deployment/aws/deploy.sh up`.
 Las variables Supabase de M7 se llaman `M7_SUPABASE_URL` y `M7_SUPABASE_KEY`;
 la SQL local se llama `M7_DATABASE_URL`. No usar un host `db` sin un servicio real
@@ -56,7 +56,7 @@ M7 se construye desde el codigo del repositorio. AWS le asigna PostgreSQL privad
 `m7-db` con volumen propio y password generado (`M7_DB_PASSWORD`). Las operaciones
 actuales de pagos e historial siguen usando el Supabase configurado de M7.
 Tras generar el entorno, `node deployment/aws/import-m7.mjs` importa sus claves
-desde `modulo7/.env` sin imprimirlas. No reemplaza la clave interna compartida de AWS.
+desde `modulo-7-tarifas-pagos-liquidaciones/.env` sin imprimirlas. No reemplaza la clave interna compartida de AWS.
 
 Comprobacion HTTPS (crea un cliente de prueba):
 `python3 deployment/aws/smoke.py`.
@@ -136,7 +136,7 @@ bash deployment/aws/deploy.sh status
 
 El script construye un servicio por vez y conserva los datos en volúmenes separados
 del stack local (`movilidad-aws`). Nunca ejecutar `down --volumes` sobre datos que quieras conservar.
-No mostrar `docker compose config` completo: contiene secretos; usar `config --quiet`.
+No mostrar `deployment/legacy/docker compose config` completo: contiene secretos; usar `config --quiet`.
 
 Abrir `https://app.DOMINIO-BASE`, `https://reservas.DOMINIO-BASE` y `https://m8.DOMINIO-BASE`.
 Registrar cuentas nuevas: las bases locales no se copian. Los proveedores OAuth externos

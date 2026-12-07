@@ -1,0 +1,31 @@
+{
+  "name": "@m8/notifications-processing",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "vitest run --config ../../../tests/modulo-8-notificaciones-documentos-soporte/services/notifications/vitest.config.ts",
+    "test:integration": "pnpm --dir ../.. run ensure:dependencies && vitest run --config ../../../tests/modulo-8-notificaciones-documentos-soporte/services/notifications/vitest.integration.config.ts",
+    "pretest": "node ../../../tests/prepare.mjs",
+    "pretest:integration": "node ../../../tests/prepare.mjs"
+  },
+  "dependencies": {
+    "@m8/shared": "workspace:*",
+    "amqplib": "^0.10.9",
+    "express": "^5.2.1",
+    "pg": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.13.3",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.2.2",
+    "typescript": "^7.0.2",
+    "vite": "^6.0.0",
+    "vitest": "^4.1.11"
+  }
+}

@@ -30,7 +30,7 @@
       "sublabel": "pide QR · valida viajes"
     },
     {
-      "id": "m2",
+      "id": "modulo-2-clientes",
       "type": "external",
       "label": "M2 Clientes",
       "sublabel": "penalizaciones · preferencias · desbloqueo"
@@ -42,13 +42,13 @@
       "sublabel": "POST /qr · /qr/validate",
       "sources": [
         {
-          "path": "modulo8/services/qr/src/qr.controller.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/qr/src/qr.controller.ts",
           "line": 84,
           "end_line": 85,
           "label": "rutas"
         },
         {
-          "path": "modulo8/services/qr/src/qr.redis-store.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/qr/src/qr.redis-store.ts",
           "line": 1,
           "label": "almacenamiento"
         }
@@ -62,13 +62,13 @@
       "explanation": "Arma el comprobante al consumir trip.completed: verifica el viaje en M6, el pago en M7 y los datos del conductor en M3.",
       "sources": [
         {
-          "path": "modulo8/services/receipts/src/routes/receipt.routes.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/receipts/src/routes/receipt.routes.ts",
           "line": 23,
           "end_line": 27,
           "label": "rutas"
         },
         {
-          "path": "modulo8/services/receipts/src/messaging/trip-completed.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/receipts/src/messaging/trip-completed.ts",
           "line": 15,
           "label": "trip.completed"
         }
@@ -82,13 +82,13 @@
       "explanation": "Tickets por viaje; el operador confirma penalizaciones (vigentes 90 días) y pide el desbloqueo de cuentas a M2.",
       "sources": [
         {
-          "path": "modulo8/services/support/src/http/penalties.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/support/src/http/penalties.ts",
           "line": 13,
           "end_line": 15,
           "label": "rutas"
         },
         {
-          "path": "modulo8/services/support/src/integrations/m2-account-review.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/support/src/integrations/m2-account-review.ts",
           "line": 17,
           "label": "desbloqueo en M2"
         }
@@ -101,12 +101,12 @@
       "sublabel": "consume eventos y arma el aviso",
       "sources": [
         {
-          "path": "modulo8/services/notifications/src/messaging/m5-trip-events.consumer.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notifications/src/messaging/m5-trip-events.consumer.ts",
           "line": 13,
           "label": "eventos de M5"
         },
         {
-          "path": "modulo8/services/notifications/src/messaging/m3-driver-document-registered.consumer.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notifications/src/messaging/m3-driver-document-registered.consumer.ts",
           "line": 12,
           "label": "documentos de M3"
         }
@@ -119,12 +119,12 @@
       "sublabel": "push web · correo · tokens de dispositivo",
       "sources": [
         {
-          "path": "modulo8/services/notification-delivery/src/http/delivery.router.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/http/delivery.router.ts",
           "line": 109,
           "label": "tokens"
         },
         {
-          "path": "modulo8/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
           "line": 29,
           "label": "preferencias en M2"
         }
@@ -137,12 +137,12 @@
       "sublabel": "notificaciones · comprobantes · soporte · entrega",
       "sources": [
         {
-          "path": "modulo8/services/support/src/db/config.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/support/src/db/config.ts",
           "line": 24,
           "label": "soporte"
         },
         {
-          "path": "modulo8/services/receipts/src/config/env.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/receipts/src/config/env.ts",
           "line": 70,
           "label": "comprobantes"
         }
@@ -161,7 +161,7 @@
       "sublabel": "mobility.events · m3.eventos · m1.eventos",
       "sources": [
         {
-          "path": "modulo8/services/shared/src/messaging/topology.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/shared/src/messaging/topology.ts",
           "line": 3,
           "label": "exchange principal"
         }
@@ -174,17 +174,17 @@
       "sublabel": "identidad · conductor · pagos",
       "sources": [
         {
-          "path": "modulo8/services/notifications/src/notifications/m1-driver-name.client.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notifications/src/notifications/m1-driver-name.client.ts",
           "line": 3,
           "label": "nombre del conductor"
         },
         {
-          "path": "modulo8/services/notifications/src/notifications/m3-vehicle.client.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notifications/src/notifications/m3-vehicle.client.ts",
           "line": 16,
           "label": "vehículo activo"
         },
         {
-          "path": "modulo8/services/receipts/src/integrations/m7-payments.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/receipts/src/integrations/m7-payments.ts",
           "line": 7,
           "label": "consulta"
         }
@@ -197,12 +197,12 @@
       "sublabel": "navegadores y correo",
       "sources": [
         {
-          "path": "modulo8/services/notification-delivery/src/infrastructure/provider/web-push-provider.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/infrastructure/provider/web-push-provider.ts",
           "line": 1,
           "label": "Web Push"
         },
         {
-          "path": "modulo8/services/notification-delivery/src/infrastructure/provider/smtp-email-sender.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/infrastructure/provider/smtp-email-sender.ts",
           "line": 1,
           "label": "SMTP"
         }
@@ -245,7 +245,7 @@
     },
     {
       "id": "m2-support",
-      "from": "m2",
+      "from": "modulo-2-clientes",
       "to": "support",
       "label": "penalizaciones vigentes (X-Secret-Key)",
       "variant": "emphasis"
@@ -253,14 +253,14 @@
     {
       "id": "support-m2",
       "from": "support",
-      "to": "m2",
+      "to": "modulo-2-clientes",
       "label": "desbloqueo por revisión",
       "variant": "emphasis"
     },
     {
       "id": "delivery-m2",
       "from": "delivery",
-      "to": "m2",
+      "to": "modulo-2-clientes",
       "label": "preferencias"
     },
     {

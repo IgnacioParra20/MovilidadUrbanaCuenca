@@ -1,0 +1,5 @@
+.env
+node_modules/
+tests/reportes/raiz/playwright-report
+tests/reportes/raiz/test-results
+.env.docker

@@ -29,7 +29,7 @@
       "sublabel": "Navegador",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 127,
           "end_line": 137
         }
@@ -69,7 +69,7 @@
       "sublabel": "Navegador",
       "sources": [
         {
-          "path": "modulo-3/compose.integracion.yml",
+          "path": "modulo-3-conductores-vehiculos/compose.integracion.yml",
           "line": 94,
           "end_line": 107
         }
@@ -88,13 +88,13 @@
       "sublabel": "React + nginx · :11001",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 127,
           "end_line": 137,
           "label": "m2-client"
         },
         {
-          "path": "m2/client/src/api.ts",
+          "path": "modulo-2-clientes/client/src/api.ts",
           "line": 9,
           "end_line": 11,
           "label": "proxy /api"
@@ -114,7 +114,7 @@
       "sublabel": "OpenStreetMap",
       "sources": [
         {
-          "path": "modulo-4/compose.integration.yml",
+          "path": "modulo-4-ubicacion-disponibilidad/compose.integration.yml",
           "line": 23,
           "label": "GEOCODING_PROVIDER_URL"
         }
@@ -133,7 +133,7 @@
       "sublabel": "nginx · :4000",
       "sources": [
         {
-          "path": "modulo-3/compose.integracion.yml",
+          "path": "modulo-3-conductores-vehiculos/compose.integracion.yml",
           "line": 94,
           "end_line": 107
         }
@@ -146,7 +146,7 @@
       ]
     },
     {
-      "id": "m2",
+      "id": "modulo-2-clientes",
       "type": "backend",
       "label": "M2 Perfil, historial y estado",
       "sublabel": "API (2 réplicas) + worker · :11000",
@@ -156,13 +156,13 @@
       "href": "c4-nivel3-componentes-m2.html",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 42,
           "end_line": 104,
           "label": "réplicas + gateway"
         },
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 118,
           "end_line": 126,
           "label": "m2-worker"
@@ -182,13 +182,13 @@
       "sublabel": "API :3004 · UI :8084",
       "sources": [
         {
-          "path": "modulo-4/compose.integration.yml",
+          "path": "modulo-4-ubicacion-disponibilidad/compose.integration.yml",
           "line": 2,
           "end_line": 36,
           "label": "m4-api"
         },
         {
-          "path": "modulo-4/compose.integration.yml",
+          "path": "modulo-4-ubicacion-disponibilidad/compose.integration.yml",
           "line": 37,
           "end_line": 50,
           "label": "m4-ui"
@@ -209,13 +209,13 @@
       "sublabel": "conductor-api + vehículos · :5000",
       "sources": [
         {
-          "path": "modulo-3/compose.integracion.yml",
+          "path": "modulo-3-conductores-vehiculos/compose.integracion.yml",
           "line": 2,
           "end_line": 21,
           "label": "m3-vehiculos"
         },
         {
-          "path": "modulo-3/compose.integracion.yml",
+          "path": "modulo-3-conductores-vehiculos/compose.integracion.yml",
           "line": 33,
           "end_line": 63,
           "label": "m3-conductor-api"
@@ -255,18 +255,18 @@
       "sublabel": "QR · comprobantes · tickets · :18000",
       "sources": [
         {
-          "path": "modulo8/compose.integracion.yaml",
+          "path": "modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml",
           "line": 6,
           "end_line": 36
         },
         {
-          "path": "modulo8/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
           "line": 25,
           "end_line": 32,
           "label": "consulta preferencias a M2"
         },
         {
-          "path": "modulo8/services/support/src/integrations/m2-account-review.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/support/src/integrations/m2-account-review.ts",
           "line": 1,
           "label": "desbloqueo por revisión en M2"
         }
@@ -288,12 +288,12 @@
       "explanation": "Publica el mismo hecho de viaje en tres exchanges, uno por consumidor: mobility.events (M2, M8), viajes.events (M3) y trip.events (M4).",
       "sources": [
         {
-          "path": "modulo6/compose.integracion.yml",
+          "path": "modulo-6-viajes-ciclo-vida/compose.integracion.yml",
           "line": 29,
           "end_line": 54
         },
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/eventos-viaje.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/eventos-viaje.service.ts",
           "line": 40,
           "end_line": 42,
           "label": "exchanges por consumidor"
@@ -314,7 +314,7 @@
       "sublabel": "asignación de conductor · :3005",
       "sources": [
         {
-          "path": "modulo-5/compose.integracion.yml",
+          "path": "modulo-5-solicitud-despacho/compose.integracion.yml",
           "line": 16,
           "end_line": 31
         }
@@ -334,7 +334,7 @@
       "sublabel": "tarifas, cargos y pagos · :17000",
       "sources": [
         {
-          "path": "modulo7/compose.integracion.yml",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/compose.integracion.yml",
           "line": 2,
           "end_line": 18,
           "label": "m7-api"
@@ -355,7 +355,7 @@
       "sublabel": "reservas y activación · :3000",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/docker-compose.yml",
+          "path": "modulo-9-reservas-programadas/docker-compose.yml",
           "line": 4,
           "end_line": 72,
           "label": "m9-reservas"
@@ -415,13 +415,13 @@
       "sublabel": "navegadores y correo",
       "sources": [
         {
-          "path": "modulo8/compose.integracion.yaml",
+          "path": "modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml",
           "line": 47,
           "end_line": 49,
           "label": "VAPID (Web Push)"
         },
         {
-          "path": "modulo8/compose.integracion.yaml",
+          "path": "modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml",
           "line": 53,
           "label": "SMTP_HOST"
         }
@@ -440,7 +440,7 @@
       "sublabel": "pagos con tarjeta",
       "sources": [
         {
-          "path": "modulo7/src/config.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/config.ts",
           "line": 14,
           "label": "MP_BASE_URL"
         }
@@ -466,13 +466,13 @@
           "label": "m1-ui"
         },
         {
-          "path": "modulo-1-identidad-acceso-ui/nginx.conf",
+          "path": "modulo-1-identidad-acceso/ui/nginx.conf",
           "line": 15,
           "end_line": 16,
           "label": "proxy a M2"
         },
         {
-          "path": "modulo-1-identidad-acceso-ui/src/App.tsx",
+          "path": "modulo-1-identidad-acceso/ui/src/App.tsx",
           "line": 184,
           "end_line": 185,
           "label": "completar perfil M2"
@@ -498,7 +498,7 @@
     {
       "id": "web-m2",
       "from": "m2web",
-      "to": "m2",
+      "to": "modulo-2-clientes",
       "label": "/api/v1 (HTTP)",
       "variant": "emphasis"
     },
@@ -516,20 +516,20 @@
     },
     {
       "id": "m2-m4",
-      "from": "m2",
+      "from": "modulo-2-clientes",
       "to": "m4",
       "label": "geocodifica"
     },
     {
       "id": "m2-m6",
-      "from": "m2",
+      "from": "modulo-2-clientes",
       "to": "m6",
       "label": "viajes del cliente"
     },
     {
       "id": "m8-m2",
       "from": "m8",
-      "to": "m2",
+      "to": "modulo-2-clientes",
       "label": "preferencias y desbloqueo",
       "variant": "emphasis"
     },
@@ -590,7 +590,7 @@
     },
     {
       "id": "m2-m8",
-      "from": "m2",
+      "from": "modulo-2-clientes",
       "to": "m8",
       "label": "penalizaciones",
       "variant": "emphasis"
@@ -684,7 +684,7 @@
     {
       "id": "front-m2",
       "from": "front",
-      "to": "m2",
+      "to": "modulo-2-clientes",
       "label": "perfil y estado",
       "variant": "emphasis"
     },

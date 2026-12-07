@@ -25,13 +25,13 @@
       "explanation": "Entrada principal del cliente. Por su proxy usa GET /v1/customers/me, POST /v1/customers (completar perfil) y GET /v1/customers/{id}/status; si la cuenta no está ACTIVA deshabilita \"Pedir un viaje\".",
       "sources": [
         {
-          "path": "modulo-1-identidad-acceso-ui/nginx.conf",
+          "path": "modulo-1-identidad-acceso/ui/nginx.conf",
           "line": 15,
           "end_line": 16,
           "label": "proxy a m2-gateway"
         },
         {
-          "path": "modulo-1-identidad-acceso-ui/src/components/CompletarPerfilM2.tsx",
+          "path": "modulo-1-identidad-acceso/ui/src/components/CompletarPerfilM2.tsx",
           "line": 24,
           "end_line": 27,
           "label": "POST /v1/customers"
@@ -49,7 +49,7 @@
       "sublabel": "React + nginx",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 127,
           "end_line": 137
         }
@@ -66,12 +66,12 @@
       "sublabel": "otro módulo",
       "sources": [
         {
-          "path": "modulo8/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery/src/infrastructure/clients/m2-preferences.client.ts",
           "line": 25,
           "end_line": 32
         },
         {
-          "path": "modulo8/services/support/src/integrations/m2-account-review.ts",
+          "path": "modulo-8-notificaciones-documentos-soporte/services/support/src/integrations/m2-account-review.ts",
           "line": 1,
           "end_line": 47,
           "label": "desbloqueo por revisión"
@@ -91,7 +91,7 @@
       "explanation": "Punto de entrada único de M2 (RNF-15). Reparte entre m2-api-1 y m2-api-2 y saca de rotación la réplica que cae.",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 81,
           "end_line": 104
         }
@@ -109,18 +109,18 @@
       "explanation": "Valida el token de usuario contra M1 (con caché en Redis). /status acepta también X-Secret-Key de otros módulos; /internal/preferences exige la clave interna de M8 y /internal/usuarios/{id}/desbloqueo exige la X-Secret-Key de Soporte.",
       "sources": [
         {
-          "path": "m2/src/middlewares/auth.middleware.ts",
+          "path": "modulo-2-clientes/src/middlewares/auth.middleware.ts",
           "line": 1,
           "end_line": 30
         },
         {
-          "path": "m2/src/app.ts",
+          "path": "modulo-2-clientes/src/app.ts",
           "line": 80,
           "end_line": 106,
           "label": "rutas protegidas"
         },
         {
-          "path": "m2/src/middlewares/auth.middleware.ts",
+          "path": "modulo-2-clientes/src/middlewares/auth.middleware.ts",
           "line": 85,
           "end_line": 95,
           "label": "requireSoporteKey"
@@ -142,17 +142,17 @@
       "sublabel": "RF-2.1 · controller + service + repo",
       "sources": [
         {
-          "path": "m2/src/controllers/customer.controller.ts",
+          "path": "modulo-2-clientes/src/controllers/customer.controller.ts",
           "line": 15,
           "end_line": 45
         },
         {
-          "path": "m2/src/services/customer.service.ts",
+          "path": "modulo-2-clientes/src/services/customer.service.ts",
           "line": 1,
           "end_line": 77
         },
         {
-          "path": "m2/src/repositories/customer.repository.ts",
+          "path": "modulo-2-clientes/src/repositories/customer.repository.ts",
           "line": 47,
           "end_line": 66
         }
@@ -169,18 +169,18 @@
       "sublabel": "RF-2.5 · penalizaciones · revisión",
       "sources": [
         {
-          "path": "m2/src/services/account-status.service.ts",
+          "path": "modulo-2-clientes/src/services/account-status.service.ts",
           "line": 18,
           "end_line": 60,
           "label": "umbrales y conteo"
         },
         {
-          "path": "m2/src/services/account-status.service.ts",
+          "path": "modulo-2-clientes/src/services/account-status.service.ts",
           "line": 223,
           "label": "desbloquearPorRevision"
         },
         {
-          "path": "m2/src/app.ts",
+          "path": "modulo-2-clientes/src/app.ts",
           "line": 94,
           "end_line": 105,
           "label": "rutas de estado y desbloqueo"
@@ -199,12 +199,12 @@
       "sublabel": "RF-2.3 · proxy a M6",
       "sources": [
         {
-          "path": "m2/src/services/trips.service.ts",
+          "path": "modulo-2-clientes/src/services/trips.service.ts",
           "line": 1,
           "end_line": 48
         },
         {
-          "path": "m2/src/clients/m6.client.ts",
+          "path": "modulo-2-clientes/src/clients/m6.client.ts",
           "line": 60,
           "end_line": 84
         }
@@ -221,12 +221,12 @@
       "sublabel": "contrato RF8.7 con M8",
       "sources": [
         {
-          "path": "m2/src/controllers/internal-preferences.controller.ts",
+          "path": "modulo-2-clientes/src/controllers/internal-preferences.controller.ts",
           "line": 1,
           "end_line": 82
         },
         {
-          "path": "m2/src/app.ts",
+          "path": "modulo-2-clientes/src/app.ts",
           "line": 103
         }
       ],
@@ -243,12 +243,12 @@
       "explanation": "Transacción SERIALIZABLE con reintentos; cada cambio incrementa la revisión del cliente y, si es favorita, escribe FavoriteAddressChanged.v1 en el outbox dentro del mismo commit.",
       "sources": [
         {
-          "path": "m2/src/direcciones/service.ts",
+          "path": "modulo-2-clientes/src/direcciones/service.ts",
           "line": 20,
           "end_line": 50
         },
         {
-          "path": "m2/src/direcciones/routes.ts",
+          "path": "modulo-2-clientes/src/direcciones/routes.ts",
           "line": 19,
           "end_line": 55
         }
@@ -265,7 +265,7 @@
       "sublabel": "RF-2.4",
       "sources": [
         {
-          "path": "m2/src/services/calificacion.service.ts",
+          "path": "modulo-2-clientes/src/services/calificacion.service.ts",
           "line": 1,
           "end_line": 80
         }
@@ -283,17 +283,17 @@
       "explanation": "Proceso separado de la API. Consume la cola m2.trip-completed (ack manual, retry y DLQ), registra los puntos del viaje y publica el outbox con publisher confirms. Deja un heartbeat en Redis que la API usa en /health.",
       "sources": [
         {
-          "path": "m2/src/worker.ts",
+          "path": "modulo-2-clientes/src/worker.ts",
           "line": 22,
           "end_line": 50
         },
         {
-          "path": "m2/src/messaging/broker.ts",
+          "path": "modulo-2-clientes/src/messaging/broker.ts",
           "line": 5,
           "end_line": 40
         },
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 118,
           "end_line": 126
         }
@@ -310,12 +310,12 @@
       "sublabel": "PostgreSQL 16 · base profiles (propia)",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 139,
           "end_line": 156
         },
         {
-          "path": "m2/prisma/schema.prisma"
+          "path": "modulo-2-clientes/prisma/schema.prisma"
         }
       ],
       "pos": [
@@ -330,7 +330,7 @@
       "sublabel": "compartido · caché con TTL",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 26
         }
       ],
@@ -346,7 +346,7 @@
       "sublabel": "exchange mobility.events",
       "sources": [
         {
-          "path": "m2/src/messaging/broker.ts",
+          "path": "modulo-2-clientes/src/messaging/broker.ts",
           "line": 5,
           "end_line": 7
         }
@@ -363,7 +363,7 @@
       "sublabel": "otro módulo",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 53
         }
       ],
@@ -379,7 +379,7 @@
       "sublabel": "otro módulo",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 32
         }
       ],
@@ -395,7 +395,7 @@
       "sublabel": "otro módulo",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 59
         }
       ],

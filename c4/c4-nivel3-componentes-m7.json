@@ -30,7 +30,7 @@
       "sublabel": "Express · :17000",
       "sources": [
         {
-          "path": "modulo7/src/index.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/index.ts",
           "line": 23,
           "label": "app"
         }
@@ -43,7 +43,7 @@
       "sublabel": "POST /tarifa/estimacion",
       "sources": [
         {
-          "path": "modulo7/src/Lautaro/estimacion-tarifa/estimacion-tarifa.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Lautaro/estimacion-tarifa/estimacion-tarifa.ts",
           "line": 87,
           "label": "ruta"
         }
@@ -56,7 +56,7 @@
       "sublabel": "POST /cancelacion/cargo",
       "sources": [
         {
-          "path": "modulo7/src/Lautaro/cargo-cancelacion/cargo-cancelacion.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Lautaro/cargo-cancelacion/cargo-cancelacion.ts",
           "line": 232,
           "label": "ruta"
         }
@@ -69,7 +69,7 @@
       "sublabel": "crear · autorizar · rechazar (API key)",
       "sources": [
         {
-          "path": "modulo7/src/Matilda/metodo-pago/rutaPago.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Matilda/metodo-pago/rutaPago.ts",
           "line": 13,
           "end_line": 22,
           "label": "rutas"
@@ -83,7 +83,7 @@
       "sublabel": "/operations",
       "sources": [
         {
-          "path": "modulo7/src/Lautaro/historial-financiero/historial-financiero.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Lautaro/historial-financiero/historial-financiero.ts",
           "line": 92,
           "label": "rutas"
         }
@@ -96,12 +96,12 @@
       "sublabel": "reintegro y pago duplicado",
       "sources": [
         {
-          "path": "modulo7/src/Aylen/reintegro/rutaReintegro.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Aylen/reintegro/rutaReintegro.ts",
           "line": 8,
           "label": "ruta"
         },
         {
-          "path": "modulo7/src/Aylen/reintegro/procesarReintegro.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Aylen/reintegro/procesarReintegro.ts",
           "line": 1,
           "label": "proceso"
         }
@@ -114,12 +114,12 @@
       "sublabel": "m7.reintegro.viaje-cancelado · DLQ",
       "sources": [
         {
-          "path": "modulo7/src/Aylen/reintegro/consumerViajeCancelado.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Aylen/reintegro/consumerViajeCancelado.ts",
           "line": 26,
           "label": "consumidor"
         },
         {
-          "path": "modulo7/src/infraestructura/rabbit.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/infraestructura/rabbit.ts",
           "line": 9,
           "label": "cola"
         }
@@ -132,7 +132,7 @@
       "sublabel": "llamadas externas",
       "sources": [
         {
-          "path": "modulo7/src/patrones/circuitBreaker.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/patrones/circuitBreaker.ts",
           "line": 1,
           "label": "patrón"
         }
@@ -145,12 +145,12 @@
       "sublabel": "PostgreSQL en la nube",
       "sources": [
         {
-          "path": "modulo7/src/config.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/config.ts",
           "line": 9,
           "label": "DATABASE_URL"
         },
         {
-          "path": "modulo7/src/supabaseClient.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/supabaseClient.ts",
           "line": 1,
           "label": "cliente"
         }
@@ -163,7 +163,7 @@
       "sublabel": "caché e idempotencia",
       "sources": [
         {
-          "path": "modulo7/src/infraestructura/redis.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/infraestructura/redis.ts",
           "line": 1,
           "label": "cliente"
         }
@@ -176,7 +176,7 @@
       "sublabel": "viajes · m7.eventos",
       "sources": [
         {
-          "path": "modulo7/src/infraestructura/rabbit.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/infraestructura/rabbit.ts",
           "line": 6,
           "end_line": 7,
           "label": "exchanges"
@@ -190,12 +190,12 @@
       "sublabel": "pagos y tokens de tarjeta",
       "sources": [
         {
-          "path": "modulo7/src/Matilda/metodo-pago/PagoCliente.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/Matilda/metodo-pago/PagoCliente.ts",
           "line": 21,
           "label": "pagos"
         },
         {
-          "path": "modulo7/src/config.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/config.ts",
           "line": 14,
           "label": "MP_BASE_URL"
         }

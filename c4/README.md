@@ -41,7 +41,7 @@ También se pueden abrir localmente: con el repo clonado, doble clic en cualquie
 
 ## De dónde sale
 
-- Niveles 1 y 2: el `docker-compose.yml` común resuelto (`docker compose config`).
+- Niveles 1 y 2: el `docker-compose.yml` común resuelto (`deployment/legacy/docker compose config`).
 - Nivel 3: el código de cada módulo. Cada componente cita archivo y línea; archify verifica que la cita exista en el commit indicado en `meta.repository.revision`.
 
 ## Actualizar

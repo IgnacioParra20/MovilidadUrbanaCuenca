@@ -41,7 +41,7 @@ export function generateEnvironment(domain, email) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const target = new URL('./.env', import.meta.url);
+    const target = new URL('.env', import.meta.url);
     if (existsSync(target)) throw new Error('El archivo deployment/aws/.env ya existe; no se reemplazaron sus claves.');
     writeFileSync(target, generateEnvironment(process.argv[2], process.argv[3]), { mode: 0o600, flag: 'wx' });
     console.log('Creado deployment/aws/.env con claves privadas nuevas. Completar M3, M7 y SMTP antes del despliegue.');

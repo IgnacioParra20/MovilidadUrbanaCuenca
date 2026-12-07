@@ -20,7 +20,7 @@ asignacion final de conductor. El SIGKILL verifica la recuperacion del claim y
 la idempotencia persistida desde un proceso independiente.
 
 Repetir: `COMPOSE_PROJECT_NAME=m9-infrastructure-tests-XXXXXXXX docker compose
--f deployment/aws/compose.recovery-test.yml up --build --abort-on-container-exit
+-f ../../tests/deployment/aws/compose.recovery-test.yml up --build --abort-on-container-exit
 --exit-code-from tests` (reemplazar XXXXXXXX por ocho caracteres hexadecimales).
 Retirar solo ese proyecto despues, incluyendo sus volumenes desechables.
 

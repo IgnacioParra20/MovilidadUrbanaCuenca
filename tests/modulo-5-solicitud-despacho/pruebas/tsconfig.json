@@ -1,0 +1,8 @@
+{
+  "extends": "../../../modulo-5-solicitud-despacho/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "../../../modulo-5-solicitud-despacho",
+    "types": ["jest", "node"]
+  },
+  "include": ["**/*", "../../../modulo-5-solicitud-despacho/src/**/*"]
+}

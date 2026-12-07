@@ -62,14 +62,14 @@ sum by (evento, resultado) (rate(m1_eventos_credenciales_total[1m])) * 60
 1. **RF-1.2:** 5 logins con contraseña incorrecta y uno más: sube `fallido` a 5 y `bloqueado` a 1.
 2. **RF-1.3:** pedir `GET /auth/validar-identidad-y-rol` con un token válido (`valida`) y sin token (`token_rechazado`).
 3. **RF-1.4:** pedir una recuperación de contraseña (`recuperacion_solicitada`) y revocar las credenciales (`credenciales_revocadas`).
-4. **Resiliencia:** `docker stop m1-redis` pasa Redis a Caído y el login sigue andando; `docker start m1-redis` lo vuelve a Arriba.
+4. **Resiliencia:** `../deployment/legacy/docker stop m1-redis` pasa Redis a Caído y el login sigue andando; `../deployment/legacy/docker start m1-redis` lo vuelve a Arriba.
 
 ## Tests
 
 | Test | Métrica |
 | --- | --- |
-| `tests/integration/metrics.integration.test.ts` | `m1_logins_total` y que las 3 existan |
-| `tests/integration/metrics-validacion.integration.test.ts` | `m1_validaciones_identidad_total` |
-| `tests/integration/metrics-credenciales.integration.test.ts` | `m1_credenciales_total` |
-| `tests/unit/recovery.publisher.unit.test.ts` | `m1_eventos_credenciales_total` |
-| `tests/e2e/rf-1.4-ae4.e2e.test.mjs` | `m1_credenciales_total` y `m1_eventos_credenciales_total` con M1, Redis y RabbitMQ reales |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/metrics.integration.test.ts` | `m1_logins_total` y que las 3 existan |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/metrics-validacion.integration.test.ts` | `m1_validaciones_identidad_total` |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/metrics-credenciales.integration.test.ts` | `m1_credenciales_total` |
+| `../tests/modulo-1-identidad-acceso/pruebas/unit/recovery.publisher.unit.test.ts` | `m1_eventos_credenciales_total` |
+| `../tests/modulo-1-identidad-acceso/pruebas/e2e/rf-1.4-ae4.e2e.test.mjs` | `m1_credenciales_total` y `m1_eventos_credenciales_total` con M1, Redis y RabbitMQ reales |

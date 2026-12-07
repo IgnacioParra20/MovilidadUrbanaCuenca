@@ -1,15 +1,15 @@
 name: movilidad-urbana
 
 include:
-  - path: ./modulo-3/compose.integracion.yml
-  - path: ./modulo-5/compose.integracion.yml
-  - path: ./M9-ReservasProgramadas/docker-compose.yml
-  - path: ./modulo6/compose.integracion.yml
-  - path: ./m2/docker-compose.app.yml
-  - path: ./modulo7/compose.integracion.yml
-  - path: ./modulo8/compose.integracion.yaml
+  - path: ./modulo-3-conductores-vehiculos/compose.integracion.yml
+  - path: ./modulo-5-solicitud-despacho/compose.integracion.yml
+  - path: ./modulo-9-reservas-programadas/docker-compose.yml
+  - path: ./modulo-6-viajes-ciclo-vida/compose.integracion.yml
+  - path: ./modulo-2-clientes/docker-compose.app.yml
+  - path: ./modulo-7-tarifas-pagos-liquidaciones/compose.integracion.yml
+  - path: ./modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml
   - path: ./modulo-1-identidad-acceso/compose.integracion.yml
-  - path: ./modulo-4/compose.integration.yml
+  - path: ./modulo-4-ubicacion-disponibilidad/compose.integration.yml
 
 networks:
   reservas-network:

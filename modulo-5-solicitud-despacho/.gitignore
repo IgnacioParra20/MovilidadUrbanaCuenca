@@ -1,0 +1,50 @@
+node_modules/
+jspm_packages/
+
+#Documentos
+
+docs
+entrega-ae2/
+
+# Snowpack dependency directory (https://snowpack.dev/)
+web_modules/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+.npm-cache/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variable files
+.env
+.env.*
+
+# Resultados locales de trabajo
+/output/
+
+# Archivos ya versionados que se mantienen tras reorganizar el módulo
+/docs/**
+!/docs/
+!/docs/**/
+!/.env.example
+!/docs/adr/ADR-001-redis-atomic-lock-and-ttl.md
+!/docs/adr/ADR-002-rabbitmq-event-driven-architecture.md
+!/docs/adr/ADR-003-m1-authentication-and-rbac.md
+!/docs/adr/ADR-004-resilient-integrations-and-fallbacks.md
+!/docs/async-events-catalog.md

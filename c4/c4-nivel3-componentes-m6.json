@@ -41,13 +41,13 @@
       "sublabel": "nginx :15000 · viajes · clientes · conductores",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/routes/viajes.routes.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/routes/viajes.routes.ts",
           "line": 24,
           "end_line": 43,
           "label": "viajes"
         },
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/routes/clientes.routes.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/routes/clientes.routes.ts",
           "line": 6,
           "label": "clientes"
         }
@@ -66,7 +66,7 @@
       "sublabel": "solicitar · asignar · finalizar",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/controllers/viajes.controller.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/controllers/viajes.controller.ts",
           "line": 1,
           "label": "controller"
         }
@@ -86,12 +86,12 @@
       "sublabel": "distancia (M4) y pago (M7)",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/finalizacion.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/finalizacion.service.ts",
           "line": 143,
           "label": "M4"
         },
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/finalizacion.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/finalizacion.service.ts",
           "line": 114,
           "label": "M7"
         }
@@ -110,12 +110,12 @@
       "sublabel": "genera y valida el QR en M8",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/qr.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/qr.service.ts",
           "line": 54,
           "label": "generar"
         },
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/qr.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/qr.service.ts",
           "line": 68,
           "label": "validar"
         }
@@ -134,7 +134,7 @@
       "sublabel": "estado del conductor en M3",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/conductor.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/conductor.service.ts",
           "line": 6,
           "label": "consulta"
         }
@@ -153,7 +153,7 @@
       "sublabel": "viajes, transiciones y outbox",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/repositories/viaje.repository.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/repositories/viaje.repository.ts",
           "line": 177,
           "label": "outbox"
         }
@@ -172,7 +172,7 @@
       "sublabel": "publica el outbox en 3 exchanges",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/services/eventos-viaje.service.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/services/eventos-viaje.service.ts",
           "line": 51,
           "end_line": 53,
           "label": "exchanges"
@@ -193,17 +193,17 @@
       "explanation": "m6-cancelacion cancela viajes y publica despacho.reabrir; m6-fachada expone consultas. Ambos llaman a la API de viajes por el gateway.",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.5-6.6/service-server.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.5-6.6/service-server.ts",
           "line": 2,
           "label": "servidor"
         },
         {
-          "path": "modulo6/src/rf-6.5-6.6/rabbitmq.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.5-6.6/rabbitmq.ts",
           "line": 20,
           "label": "reabre despacho"
         },
         {
-          "path": "modulo6/src/rf-6.4-6.7/server.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.4-6.7/server.ts",
           "line": 6,
           "label": "servidor"
         }
@@ -222,7 +222,7 @@
       "sublabel": "PostgreSQL",
       "sources": [
         {
-          "path": "modulo6/src/rf-6.1-6.2-6.3/db/pool.ts",
+          "path": "modulo-6-viajes-ciclo-vida/src/rf-6.1-6.2-6.3/db/pool.ts",
           "line": 1,
           "label": "pool"
         }

@@ -1,0 +1,14 @@
+{
+  "extends": "../../../../modulo-8-notificaciones-documentos-soporte/services/notifications/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "..",
+    "module": "ESNext",
+    "moduleResolution": "Bundler"
+  },
+  "include": [
+    "../../../../modulo-8-notificaciones-documentos-soporte/services/notifications/src",
+    "pruebas",
+    "vitest.config.ts"
+  ]
+}

@@ -41,7 +41,7 @@
       "sublabel": "ubicación · cercanos · geocode",
       "sources": [
         {
-          "path": "modulo-4/src/app.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/app.ts",
           "line": 130,
           "end_line": 137,
           "label": "rutas"
@@ -61,7 +61,7 @@
       "sublabel": "valida el token en M1",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/auth/m1-auth.adapter.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/auth/m1-auth.adapter.ts",
           "line": 31,
           "label": "validación"
         }
@@ -81,12 +81,12 @@
       "explanation": "Arquitectura hexagonal: los casos de uso dependen de puertos, no de Redis ni Postgres.",
       "sources": [
         {
-          "path": "modulo-4/src/application/use-cases/update-location.usecase.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/application/use-cases/update-location.usecase.ts",
           "line": 1,
           "label": "actualizar"
         },
         {
-          "path": "modulo-4/src/application/use-cases/search-nearby-drivers.usecase.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/application/use-cases/search-nearby-drivers.usecase.ts",
           "line": 1,
           "label": "cercanos"
         }
@@ -105,12 +105,12 @@
       "sublabel": "geocode · distancia y ETA",
       "sources": [
         {
-          "path": "modulo-4/src/application/use-cases/geocode-address.usecase.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/application/use-cases/geocode-address.usecase.ts",
           "line": 1,
           "label": "geocode"
         },
         {
-          "path": "modulo-4/src/application/use-cases/estimate-distance-eta.usecase.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/application/use-cases/estimate-distance-eta.usecase.ts",
           "line": 1,
           "label": "estimate"
         }
@@ -129,12 +129,12 @@
       "sublabel": "libera u ocupa al conductor",
       "sources": [
         {
-          "path": "modulo-4/src/application/event-handlers/trip-event.handler.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/application/event-handlers/trip-event.handler.ts",
           "line": 1,
           "label": "handler"
         },
         {
-          "path": "modulo-4/src/infrastructure/rabbitmq/rabbitmq-trip-event.consumer.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/rabbitmq/rabbitmq-trip-event.consumer.ts",
           "line": 41,
           "label": "consumidor"
         }
@@ -153,7 +153,7 @@
       "sublabel": "Redis GEO",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/redis/redis-location.repository.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/redis/redis-location.repository.ts",
           "line": 1,
           "label": "repositorio"
         }
@@ -172,7 +172,7 @@
       "sublabel": "PostgreSQL",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/postgres/postgres-location-history.repository.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/postgres/postgres-location-history.repository.ts",
           "line": 1,
           "label": "repositorio"
         }
@@ -191,7 +191,7 @@
       "sublabel": "driver.availability_changed",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/rabbitmq/rabbitmq-event.publisher.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/rabbitmq/rabbitmq-event.publisher.ts",
           "line": 20,
           "label": "evento"
         }
@@ -222,7 +222,7 @@
       "sublabel": "historial",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/config/env.config.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/config/env.config.ts",
           "line": 13,
           "label": "POSTGRES_URL"
         }
@@ -241,7 +241,7 @@
       "sublabel": "trip.events · driver.events",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/rabbitmq/rabbitmq.connection.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/rabbitmq/rabbitmq.connection.ts",
           "line": 98,
           "label": "cola"
         }
@@ -260,7 +260,7 @@
       "sublabel": "OpenStreetMap",
       "sources": [
         {
-          "path": "modulo-4/src/infrastructure/geocoding/http-geocoding.adapter.ts",
+          "path": "modulo-4-ubicacion-disponibilidad/src/infrastructure/geocoding/http-geocoding.adapter.ts",
           "line": 40,
           "label": "HTTP"
         }

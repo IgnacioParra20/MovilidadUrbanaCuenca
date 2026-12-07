@@ -71,11 +71,11 @@ services:
   m1-ui:
     image: "${M1_UI_IMAGE:-m1-identidad-acceso-ui:local}"
     build:
-      context: ../modulo-1-identidad-acceso-ui
+      context: ui
       dockerfile: Dockerfile
       args:
         VITE_API_URL: ""
-        # Clave pública de prueba de Mercado Pago (la misma MP_PUBLIC_KEY de modulo7/.env).
+        # Clave pública de prueba de Mercado Pago (la misma MP_PUBLIC_KEY de modulo-7-tarifas-pagos-liquidaciones/.env).
         VITE_MP_PUBLIC_KEY: "${MP_PUBLIC_KEY:-}"
     ports:
       - "127.0.0.1:${M1_UI_PORT:-5173}:80"

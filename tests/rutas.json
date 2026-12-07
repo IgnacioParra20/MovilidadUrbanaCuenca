@@ -1,0 +1,20 @@
+{
+  "tests/modulo-9-reservas-programadas": "modulo-9-reservas-programadas",
+  "tests/modulo-2-clientes": "modulo-2-clientes",
+  "tests/modulo-1-identidad-acceso": "modulo-1-identidad-acceso",
+  "tests/modulo-3-conductores-vehiculos/M3-Conductor": "modulo-3-conductores-vehiculos/M3-Conductor",
+  "tests/modulo-3-conductores-vehiculos": "modulo-3-conductores-vehiculos",
+  "tests/modulo-3-conductores-vehiculos/m3-vehiculos": "modulo-3-conductores-vehiculos/m3-vehiculos",
+  "tests/modulo-4-ubicacion-disponibilidad": "modulo-4-ubicacion-disponibilidad",
+  "tests/modulo-5-solicitud-despacho": "modulo-5-solicitud-despacho",
+  "tests/modulo-6-viajes-ciclo-vida": "modulo-6-viajes-ciclo-vida",
+  "tests/modulo-7-tarifas-pagos-liquidaciones/M7-cargo-cancelacion": "modulo-7-tarifas-pagos-liquidaciones/M7-cargo-cancelacion",
+  "tests/modulo-7-tarifas-pagos-liquidaciones": "modulo-7-tarifas-pagos-liquidaciones",
+  "tests/modulo-8-notificaciones-documentos-soporte": "modulo-8-notificaciones-documentos-soporte",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/notification-delivery": "modulo-8-notificaciones-documentos-soporte/services/notification-delivery",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/notifications": "modulo-8-notificaciones-documentos-soporte/services/notifications",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/qr": "modulo-8-notificaciones-documentos-soporte/services/qr",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/receipts": "modulo-8-notificaciones-documentos-soporte/services/receipts",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/shared": "modulo-8-notificaciones-documentos-soporte/services/shared",
+  "tests/modulo-8-notificaciones-documentos-soporte/services/support": "modulo-8-notificaciones-documentos-soporte/services/support"
+}

@@ -44,7 +44,7 @@ M1_METRICS_TARGET=host.docker.internal:3001
 docker compose --profile metricas up -d alloy
 ```
 
-El perfil `metricas` hace que Alloy arranque solo cuando se pide: un `docker compose up` normal no lo levanta.
+El perfil `metricas` hace que Alloy arranque solo cuando se pide: un `../deployment/legacy/docker compose up` normal no lo levanta.
 
 Para comprobar que lee a M1: abrir `http://localhost:12345`, entrar a `prometheus.scrape.m1` y ver el target en estado **up**.
 
@@ -69,6 +69,6 @@ Las métricas tardan unos 30 segundos en aparecer: 15 de lectura más el envío.
 ## Demo
 
 1. Con el tablero abierto, hacer 5 logins fallidos y uno más: aparece la línea de `bloqueado` en RF-1.2.
-2. `docker compose stop redis`: el panel Redis pasa a Caído y el login sigue respondiendo.
-3. `docker compose start redis`: vuelve a Arriba sin reiniciar M1.
+2. `../deployment/legacy/docker compose stop redis`: el panel Redis pasa a Caído y el login sigue respondiendo.
+3. `../deployment/legacy/docker compose start redis`: vuelve a Arriba sin reiniciar M1.
 4. Correr el test de estrés y ver subir los pedidos por segundo y el p95.

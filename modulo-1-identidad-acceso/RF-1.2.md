@@ -146,6 +146,6 @@ npm start
 npm test
 ```
 
-- `tests/integration/login-rate-limit.integration.test.ts`: límite de intentos y respuesta 429.
-- `tests/integration/auth-events.integration.test.ts`: publicación de eventos en RabbitMQ.
-- `tests/integration/auth-me.integration.test.ts`: datos del usuario autenticado con `GET /auth/me`.
+- `../tests/modulo-1-identidad-acceso/pruebas/integration/login-rate-limit.integration.test.ts`: límite de intentos y respuesta 429.
+- `../tests/modulo-1-identidad-acceso/pruebas/integration/auth-events.integration.test.ts`: publicación de eventos en RabbitMQ.
+- `../tests/modulo-1-identidad-acceso/pruebas/integration/auth-me.integration.test.ts`: datos del usuario autenticado con `GET /auth/me`.

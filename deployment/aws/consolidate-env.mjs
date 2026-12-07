@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 const parse=p=>existsSync(p)?Object.fromEntries(readFileSync(p,'utf8').split(/\r?\n/).filter(l=>/^[A-Z0-9_]+=/.test(l)).map(l=>{const i=l.indexOf('=');return [l.slice(0,i),l.slice(i+1).trim()]})):{};
-const local=parse('.env'),aws=parse('deployment/aws/.env'),m7=parse('modulo7/.env');
+const local=parse('.env'),aws=parse('deployment/aws/.env'),m7=parse('modulo-7-tarifas-pagos-liquidaciones/.env');
 for(const [from,to] of Object.entries({SUPABASE_URL:'M7_SUPABASE_URL',SUPABASE_KEY:'M7_SUPABASE_KEY',MP_ACCESS_TOKEN:'MP_ACCESS_TOKEN',MP_PUBLIC_KEY:'MP_PUBLIC_KEY',DATABASE_URL:'M7_DATABASE_URL'})){
  if(m7[from])local[to]=m7[from];
  if(from!=='DATABASE_URL' && m7[from] && (!aws[to] || /placeholder|invalid/.test(aws[to])))aws[to]=m7[from];

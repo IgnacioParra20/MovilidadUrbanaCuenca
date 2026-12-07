@@ -4,13 +4,19 @@ on:
   push:
     branches: [ '**' ]
     paths:
-      - 'modulo6/**'
+      - 'modulo-6-viajes-ciclo-vida/**'
+      - 'tests/modulo-6-viajes-ciclo-vida/**'
+      - 'tests/prepare.mjs'
+      - 'tests/rutas.json'
       - 'README.md'
       - '.github/workflows/m6-tests.yml'
   pull_request:
     branches: [ '**' ]
     paths:
-      - 'modulo6/**'
+      - 'modulo-6-viajes-ciclo-vida/**'
+      - 'tests/modulo-6-viajes-ciclo-vida/**'
+      - 'tests/prepare.mjs'
+      - 'tests/rutas.json'
       - 'README.md'
 
 jobs:
@@ -25,29 +31,29 @@ jobs:
       with:
         node-version: '22'
         cache: npm
-        cache-dependency-path: modulo6/package-lock.json
+        cache-dependency-path: modulo-6-viajes-ciclo-vida/package-lock.json
 
     - name: Install dependencies
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: npm ci
 
     - name: Levantar stack integrado
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: docker compose up -d --build
 
     - name: Compilar servicios
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: npm run build
 
     - name: Ejecutar tests unitarios
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: npm test
 
     - name: Ejecutar tests E2E
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: npm run test:e2e
 
     - name: Detener stack integrado
       if: always()
-      working-directory: modulo6
+      working-directory: modulo-6-viajes-ciclo-vida
       run: docker compose down

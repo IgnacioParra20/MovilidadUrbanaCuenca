@@ -1,0 +1,18 @@
+{
+  "name": "p3-ae1-2026-m3",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test --config ../tests/modulo-3-conductores-vehiculos/playwright.config.js",
+    "test:e2e:report": "playwright show-report ../tests/reportes/modulo-3-conductores-vehiculos/playwright-report",
+    "pretest:e2e": "node ../tests/prepare.mjs",
+    "pretest:e2e:report": "node ../tests/prepare.mjs"
+  },
+  "dependencies": {
+    "amqplib": "^2.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/amqplib": "^0.10.8",
+    "@types/node": "^26.6.6"
+  }
+}

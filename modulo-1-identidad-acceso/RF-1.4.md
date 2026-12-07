@@ -209,11 +209,11 @@ npm test
 
 | Archivo | Qué verifica |
 |---|---|
-| `tests/unit/recovery-token.repository.unit.test.ts` | TTL de 15 minutos, hash, uso único, token anterior invalidado, dos usos simultáneos |
-| `tests/unit/credential-revocation.repository.unit.test.ts` | Marca de revocación y su vencimiento |
-| `tests/unit/credential-revocation.service.unit.test.ts` | Qué tokens quedan revocados y evento publicado |
-| `tests/unit/recovery.publisher.unit.test.ts` | Contenido de los eventos |
-| `tests/integration/password-recovery.service.integration.test.ts` | Flujo completo por HTTP, vencimiento, concurrencia, Redis caído y RabbitMQ caído |
-| `tests/integration/credential-revocation.middleware.integration.test.ts` | Rechazo de JWT revocados sin afectar al resto |
-| `tests/integration/revocation.controller.integration.test.ts` | Endpoint de revocación |
-| `tests/e2e/identidad-acceso.e2e.test.ts` (Flujo 5) | Flujo heredado de AE1, ahora tomando el token del evento |
+| `../tests/modulo-1-identidad-acceso/pruebas/unit/recovery-token.repository.unit.test.ts` | TTL de 15 minutos, hash, uso único, token anterior invalidado, dos usos simultáneos |
+| `../tests/modulo-1-identidad-acceso/pruebas/unit/credential-revocation.repository.unit.test.ts` | Marca de revocación y su vencimiento |
+| `../tests/modulo-1-identidad-acceso/pruebas/unit/credential-revocation.service.unit.test.ts` | Qué tokens quedan revocados y evento publicado |
+| `../tests/modulo-1-identidad-acceso/pruebas/unit/recovery.publisher.unit.test.ts` | Contenido de los eventos |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/password-recovery.service.integration.test.ts` | Flujo completo por HTTP, vencimiento, concurrencia, Redis caído y RabbitMQ caído |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/credential-revocation.middleware.integration.test.ts` | Rechazo de JWT revocados sin afectar al resto |
+| `../tests/modulo-1-identidad-acceso/pruebas/integration/revocation.controller.integration.test.ts` | Endpoint de revocación |
+| `../tests/modulo-1-identidad-acceso/pruebas/e2e/identidad-acceso.e2e.test.ts` (Flujo 5) | Flujo heredado de AE1, ahora tomando el token del evento |

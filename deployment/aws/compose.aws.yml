@@ -79,7 +79,7 @@ services:
       M7_URL: http://m7-api:3000
   m7-api:
     build:
-      context: ./modulo7
+      context: ./modulo-7-tarifas-pagos-liquidaciones
       dockerfile: Dockerfile
     ports: !reset []
     # No heredar las credenciales locales ni usar el sandbox de M7 en AWS.

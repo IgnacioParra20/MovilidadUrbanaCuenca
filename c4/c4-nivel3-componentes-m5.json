@@ -41,7 +41,7 @@
       "sublabel": "ride-requests · offers · candidatos",
       "sources": [
         {
-          "path": "modulo-5/src/index.ts",
+          "path": "modulo-5-solicitud-despacho/src/index.ts",
           "line": 141,
           "end_line": 160,
           "label": "rutas"
@@ -61,7 +61,7 @@
       "sublabel": "valida con M1 · requireConductor",
       "sources": [
         {
-          "path": "modulo-5/src/middleware/auth.middleware.ts",
+          "path": "modulo-5-solicitud-despacho/src/middleware/auth.middleware.ts",
           "line": 5,
           "label": "validación"
         }
@@ -81,7 +81,7 @@
       "explanation": "Núcleo del módulo: estima la tarifa, busca conductores cercanos, envía ofertas y, al aceptarse, crea y asigna el viaje en M6.",
       "sources": [
         {
-          "path": "modulo-5/src/services/ride-request.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/ride-request.service.ts",
           "line": 33,
           "label": "servicio"
         }
@@ -100,7 +100,7 @@
       "sublabel": "conductores cercanos",
       "sources": [
         {
-          "path": "modulo-5/src/services/m4-client.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/m4-client.service.ts",
           "line": 34,
           "label": "cliente"
         }
@@ -119,7 +119,7 @@
       "sublabel": "solicitudes, ofertas y auditoría",
       "sources": [
         {
-          "path": "modulo-5/src/services/db.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/db.service.ts",
           "line": 1,
           "label": "servicio"
         }
@@ -138,12 +138,12 @@
       "sublabel": "colas de ofertas · eventos de despacho",
       "sources": [
         {
-          "path": "modulo-5/src/services/rabbitmq.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/rabbitmq.service.ts",
           "line": 73,
           "label": "colas"
         },
         {
-          "path": "modulo-5/src/services/rabbitmq.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/rabbitmq.service.ts",
           "line": 76,
           "label": "exchange"
         }
@@ -175,7 +175,7 @@
       "sublabel": "estado efímero",
       "sources": [
         {
-          "path": "modulo-5/src/services/redis.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/redis.service.ts",
           "line": 30,
           "label": "cliente"
         }
@@ -218,12 +218,12 @@
       "sublabel": "otros módulos",
       "sources": [
         {
-          "path": "modulo-5/src/services/ride-request.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/ride-request.service.ts",
           "line": 1017,
           "label": "asigna conductor"
         },
         {
-          "path": "modulo-5/src/services/ride-request.service.ts",
+          "path": "modulo-5-solicitud-despacho/src/services/ride-request.service.ts",
           "line": 318,
           "label": "estimación"
         }

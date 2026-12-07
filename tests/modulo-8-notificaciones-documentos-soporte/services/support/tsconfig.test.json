@@ -1,0 +1,19 @@
+{
+  "extends": "../../../../modulo-8-notificaciones-documentos-soporte/services/support/tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "..",
+    "allowJs": true,
+    "checkJs": true
+  },
+  "include": [
+    "../../../../modulo-8-notificaciones-documentos-soporte/services/support/src/**/*",
+    "pruebas/**/*",
+    "../../../../modulo-8-notificaciones-documentos-soporte/services/support/scripts/**/*.mjs",
+    "../../../../modulo-8-notificaciones-documentos-soporte/services/support/vitest*.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

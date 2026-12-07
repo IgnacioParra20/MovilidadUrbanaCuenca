@@ -41,13 +41,13 @@
       "sublabel": "conductor · valoraciones · valida en M1",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/routes/conductorRoutes.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/routes/conductorRoutes.js",
           "line": 30,
           "end_line": 61,
           "label": "rutas"
         },
         {
-          "path": "modulo-3/M3-Conductor/src/infraestructure/m1Client.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/infraestructure/m1Client.js",
           "line": 4,
           "label": "validación"
         }
@@ -66,12 +66,12 @@
       "sublabel": "conductores · valoraciones · notificaciones",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/controllers/conductoresController.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/controllers/conductoresController.js",
           "line": 1,
           "label": "conductores"
         },
         {
-          "path": "modulo-3/M3-Conductor/src/controllers/valoracionesController.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/controllers/valoracionesController.js",
           "line": 1,
           "label": "valoraciones"
         }
@@ -90,12 +90,12 @@
       "sublabel": "conductores (Supabase) · caché (Redis)",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/repositories/conductorDBRepository.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/repositories/conductorDBRepository.js",
           "line": 1,
           "label": "conductores"
         },
         {
-          "path": "modulo-3/M3-Conductor/src/repositories/redisRepository.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/repositories/redisRepository.js",
           "line": 1,
           "label": "caché"
         }
@@ -115,12 +115,12 @@
       "explanation": "Publica en RabbitMQ; si el circuito se abre, guarda el evento en Kafka y lo republica después.",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/infraestructure/messagingGateway.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/infraestructure/messagingGateway.js",
           "line": 38,
           "label": "publicación"
         },
         {
-          "path": "modulo-3/M3-Conductor/src/infraestructure/kafkaFallback.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/infraestructure/kafkaFallback.js",
           "line": 23,
           "label": "respaldo"
         }
@@ -139,12 +139,12 @@
       "sublabel": "eventos de conductor y viaje.finalizado",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/consumers/driverEventsConsumer.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/consumers/driverEventsConsumer.js",
           "line": 17,
           "label": "cola"
         },
         {
-          "path": "modulo-3/M3-Conductor/src/infraestructure/rabbitmq.topology.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/infraestructure/rabbitmq.topology.js",
           "line": 8,
           "label": "viaje.finalizado"
         }
@@ -163,17 +163,17 @@
       "sublabel": "/vehiculos · /documentos · idempotencia",
       "sources": [
         {
-          "path": "modulo-3/m3-vehiculos/src/vehiculos/vehiculo-routes.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/vehiculos/vehiculo-routes.ts",
           "line": 16,
           "label": "vehículos"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/documents/documents-routes.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/documents/documents-routes.ts",
           "line": 15,
           "label": "documentos"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/middlewares/idempotencia.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/middlewares/idempotencia.ts",
           "line": 1,
           "label": "idempotencia"
         }
@@ -192,12 +192,12 @@
       "sublabel": "vehículos y documentación",
       "sources": [
         {
-          "path": "modulo-3/m3-vehiculos/src/vehiculos/vehiculo-service.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/vehiculos/vehiculo-service.ts",
           "line": 1,
           "label": "vehículos"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/documents/documents-service.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/documents/documents-service.ts",
           "line": 1,
           "label": "documentos"
         }
@@ -216,12 +216,12 @@
       "sublabel": "publica y valida documentos",
       "sources": [
         {
-          "path": "modulo-3/m3-vehiculos/src/documents/documents.events.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/documents/documents.events.ts",
           "line": 16,
           "label": "publicación"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/documents/documents-consumers.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/documents/documents-consumers.ts",
           "line": 7,
           "label": "validación"
         }
@@ -240,12 +240,12 @@
       "sublabel": "conductores y vehículos",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/config/SupabaseClient.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/config/SupabaseClient.js",
           "line": 4,
           "label": "conductor"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/config/supabaseClient.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/config/supabaseClient.ts",
           "line": 1,
           "label": "vehículos"
         }
@@ -264,12 +264,12 @@
       "sublabel": "caché e idempotencia",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/config/redisClient.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/config/redisClient.js",
           "line": 1,
           "label": "conductor"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/config/redisClient.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/config/redisClient.ts",
           "line": 3,
           "label": "vehículos"
         }
@@ -288,12 +288,12 @@
       "sublabel": "m3.conductores.events · m3.eventos · viajes.events",
       "sources": [
         {
-          "path": "modulo-3/M3-Conductor/src/config/rabbitmqClient.js",
+          "path": "modulo-3-conductores-vehiculos/M3-Conductor/src/config/rabbitmqClient.js",
           "line": 8,
           "label": "conductor"
         },
         {
-          "path": "modulo-3/m3-vehiculos/src/config/rabbitClient.ts",
+          "path": "modulo-3-conductores-vehiculos/m3-vehiculos/src/config/rabbitClient.ts",
           "line": 6,
           "label": "vehículos"
         }

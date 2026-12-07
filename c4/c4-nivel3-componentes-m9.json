@@ -30,7 +30,7 @@
       "sublabel": "crear · listar · actualizar · cancelar",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/routes/reserva.routes.ts",
+          "path": "modulo-9-reservas-programadas/src/routes/reserva.routes.ts",
           "line": 10,
           "end_line": 14,
           "label": "rutas"
@@ -44,7 +44,7 @@
       "sublabel": "valida con M1",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/middleware/auth.middleware.ts",
+          "path": "modulo-9-reservas-programadas/src/middleware/auth.middleware.ts",
           "line": 39,
           "label": "validación"
         }
@@ -57,7 +57,7 @@
       "sublabel": "reglas de la reserva",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/services/reserva.service.ts",
+          "path": "modulo-9-reservas-programadas/src/services/reserva.service.ts",
           "line": 72,
           "label": "servicio"
         }
@@ -70,7 +70,7 @@
       "sublabel": "node-cron · activa reservas vencidas",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/jobs/reservas.scheduler.ts",
+          "path": "modulo-9-reservas-programadas/src/jobs/reservas.scheduler.ts",
           "line": 3,
           "label": "cron"
         }
@@ -84,12 +84,12 @@
       "explanation": "Con un lock distribuido en Redis, resuelve la ruta en M4, la tarifa en M7 y activa el despacho en M5 con un token delegado de M1. Reintenta si M4 falla.",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/services/activacion-reserva.service.ts",
+          "path": "modulo-9-reservas-programadas/src/services/activacion-reserva.service.ts",
           "line": 19,
           "label": "servicio"
         },
         {
-          "path": "M9-ReservasProgramadas/src/locks/redis-distributed-lock.ts",
+          "path": "modulo-9-reservas-programadas/src/locks/redis-distributed-lock.ts",
           "line": 1,
           "label": "lock"
         }
@@ -102,17 +102,17 @@
       "sublabel": "M4 ruta · M5 despacho · M7 tarifa · token delegado",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/clients/m4-route.resolver.ts",
+          "path": "modulo-9-reservas-programadas/src/clients/m4-route.resolver.ts",
           "line": 27,
           "label": "M4"
         },
         {
-          "path": "M9-ReservasProgramadas/src/clients/m5-dispatch.client.ts",
+          "path": "modulo-9-reservas-programadas/src/clients/m5-dispatch.client.ts",
           "line": 111,
           "label": "M5"
         },
         {
-          "path": "M9-ReservasProgramadas/src/clients/delegated-dispatch-token.provider.ts",
+          "path": "modulo-9-reservas-programadas/src/clients/delegated-dispatch-token.provider.ts",
           "line": 46,
           "label": "token delegado"
         }
@@ -125,12 +125,12 @@
       "sublabel": "reservas · outbox · operaciones",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/repositories/prisma-reserva.repository.ts",
+          "path": "modulo-9-reservas-programadas/src/repositories/prisma-reserva.repository.ts",
           "line": 1,
           "label": "reservas"
         },
         {
-          "path": "M9-ReservasProgramadas/src/repositories/prisma-outbox.repository.ts",
+          "path": "modulo-9-reservas-programadas/src/repositories/prisma-outbox.repository.ts",
           "line": 1,
           "label": "outbox"
         }
@@ -144,18 +144,18 @@
       "explanation": "El outbox worker publica reservation.*.v1; el consumidor procesa el resultado del despacho.",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/messaging/outbox.worker.ts",
+          "path": "modulo-9-reservas-programadas/src/messaging/outbox.worker.ts",
           "line": 1,
           "label": "worker"
         },
         {
-          "path": "M9-ReservasProgramadas/src/messaging/reservation-events.ts",
+          "path": "modulo-9-reservas-programadas/src/messaging/reservation-events.ts",
           "line": 8,
           "end_line": 13,
           "label": "eventos"
         },
         {
-          "path": "M9-ReservasProgramadas/src/messaging/rabbitmq-consumer.ts",
+          "path": "modulo-9-reservas-programadas/src/messaging/rabbitmq-consumer.ts",
           "line": 32,
           "label": "consumidor"
         }
@@ -168,7 +168,7 @@
       "sublabel": "m9_reservas",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/config/env.ts",
+          "path": "modulo-9-reservas-programadas/src/config/env.ts",
           "line": 52,
           "label": "DATABASE_URL"
         }
@@ -181,7 +181,7 @@
       "sublabel": "caché y locks",
       "sources": [
         {
-          "path": "M9-ReservasProgramadas/src/cache/redis-reservation-cache.ts",
+          "path": "modulo-9-reservas-programadas/src/cache/redis-reservation-cache.ts",
           "line": 1,
           "label": "caché"
         }

@@ -5,9 +5,9 @@ on:
   push:
     branches: [ '**' ]
     tags: [ 'm2-*' ]
-    paths: [ 'm2/**', '.github/workflows/ci-grupo05.yml' ]
+    paths: [ 'modulo-2-clientes/**', 'tests/modulo-2-clientes/**', 'tests/prepare.mjs', 'tests/rutas.json', '.github/workflows/ci-grupo05.yml' ]
   pull_request:
-    paths: [ 'm2/**', '.github/workflows/ci-grupo05.yml' ]
+    paths: [ 'modulo-2-clientes/**', 'tests/modulo-2-clientes/**', 'tests/prepare.mjs', 'tests/rutas.json', '.github/workflows/ci-grupo05.yml' ]
   workflow_dispatch:
 
 jobs:
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: m2
+        working-directory: modulo-2-clientes
     steps:
       - uses: actions/checkout@v4
 
@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: m2/package-lock.json
+          cache-dependency-path: modulo-2-clientes/package-lock.json
 
       - name: Instalar dependencias
         run: npm ci
@@ -42,7 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: m2/client
+        working-directory: modulo-2-clientes/client
     steps:
       - uses: actions/checkout@v4
 
@@ -50,7 +50,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: m2/client/package-lock.json
+          cache-dependency-path: modulo-2-clientes/client/package-lock.json
 
       - name: Instalar dependencias
         run: npm ci
@@ -69,9 +69,9 @@ jobs:
       matrix:
         include:
           - imagen: api
-            contexto: m2
+            contexto: modulo-2-clientes
           - imagen: client
-            contexto: m2/client
+            contexto: modulo-2-clientes/client
     env:
       REPO: leangau/integration-m2-ae2
       # Secretos con prefijo M2_ para no chocar con los de otros módulos.

@@ -24,7 +24,7 @@
       "explanation": "Persona que se registra, gestiona su perfil y direcciones, pide y reserva viajes y califica al conductor.",
       "sources": [
         {
-          "path": "m2/docker-compose.app.yml",
+          "path": "modulo-2-clientes/docker-compose.app.yml",
           "line": 127,
           "end_line": 137,
           "label": "m2-client (web del pasajero)"
@@ -39,7 +39,7 @@
       "explanation": "Persona que gestiona su perfil de conductor y sus vehículos y recibe valoraciones de los viajes finalizados.",
       "sources": [
         {
-          "path": "modulo-3/compose.integracion.yml",
+          "path": "modulo-3-conductores-vehiculos/compose.integracion.yml",
           "line": 94,
           "end_line": 107,
           "label": "m3-conductor-frontend"
@@ -91,7 +91,7 @@
       "explanation": "Proveedor de geocodificación que usa M4 por defecto; se puede reemplazar por un mock con USE_MOCK_GEOCODING=true.",
       "sources": [
         {
-          "path": "modulo-4/compose.integration.yml",
+          "path": "modulo-4-ubicacion-disponibilidad/compose.integration.yml",
           "line": 23,
           "label": "GEOCODING_PROVIDER_URL"
         }
@@ -134,7 +134,7 @@
       "explanation": "M7 tokeniza la tarjeta y cobra el viaje con la API de Mercado Pago.",
       "sources": [
         {
-          "path": "modulo7/src/config.ts",
+          "path": "modulo-7-tarifas-pagos-liquidaciones/src/config.ts",
           "line": 14,
           "label": "MP_BASE_URL"
         }
@@ -148,13 +148,13 @@
       "explanation": "M8 envía notificaciones push a los navegadores (VAPID) y correos, como la recuperación de contraseña de M1.",
       "sources": [
         {
-          "path": "modulo8/compose.integracion.yaml",
+          "path": "modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml",
           "line": 47,
           "end_line": 49,
           "label": "VAPID (Web Push)"
         },
         {
-          "path": "modulo8/compose.integracion.yaml",
+          "path": "modulo-8-notificaciones-documentos-soporte/compose.integracion.yaml",
           "line": 53,
           "label": "SMTP_HOST"
         }
